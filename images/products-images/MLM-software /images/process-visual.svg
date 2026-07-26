@@ -1,0 +1,57 @@
+<svg width="860" height="980" viewBox="0 0 860 980" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="860" height="980" rx="40" fill="url(#bg)"/>
+  <circle cx="144" cy="125" r="88" fill="#73E4D5" fill-opacity="0.18"/>
+  <circle cx="726" cy="827" r="96" fill="#FFC872" fill-opacity="0.16"/>
+  <path d="M430 138V832" stroke="#103A4E" stroke-width="10" stroke-linecap="round" stroke-dasharray="18 24"/>
+  <g filter="url(#shadow)">
+    <rect x="182" y="106" width="496" height="112" rx="28" fill="white"/>
+    <circle cx="238" cy="162" r="28" fill="#DFF1F5"/>
+    <text x="224" y="171" fill="#0F6C74" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="700">1</text>
+    <text x="292" y="156" fill="#103A4E" font-family="Georgia, serif" font-size="34" font-weight="700">Upload File</text>
+    <text x="292" y="192" fill="#60707B" font-family="Trebuchet MS, sans-serif" font-size="22">Add source PDF or PRN document</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="90" y="258" width="496" height="112" rx="28" fill="white"/>
+    <circle cx="146" cy="314" r="28" fill="#FFF2D8"/>
+    <text x="132" y="323" fill="#D2842A" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="700">2</text>
+    <text x="200" y="308" fill="#103A4E" font-family="Georgia, serif" font-size="34" font-weight="700">Pick Type</text>
+    <text x="200" y="344" fill="#60707B" font-family="Trebuchet MS, sans-serif" font-size="22">Optional document classification</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="182" y="410" width="496" height="112" rx="28" fill="white"/>
+    <circle cx="238" cy="466" r="28" fill="#DFF1F5"/>
+    <text x="224" y="475" fill="#0F6C74" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="700">3</text>
+    <text x="292" y="460" fill="#103A4E" font-family="Georgia, serif" font-size="34" font-weight="700">Process Data</text>
+    <text x="292" y="496" fill="#60707B" font-family="Trebuchet MS, sans-serif" font-size="22">System reads all customs fields automatically</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="90" y="562" width="496" height="112" rx="28" fill="white"/>
+    <circle cx="146" cy="618" r="28" fill="#FFF2D8"/>
+    <text x="132" y="627" fill="#D2842A" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="700">4</text>
+    <text x="200" y="612" fill="#103A4E" font-family="Georgia, serif" font-size="34" font-weight="700">Download Excel</text>
+    <text x="200" y="648" fill="#60707B" font-family="Trebuchet MS, sans-serif" font-size="22">Ready-to-review organized result file</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="182" y="714" width="496" height="112" rx="28" fill="white"/>
+    <circle cx="238" cy="770" r="28" fill="#DFF1F5"/>
+    <text x="224" y="779" fill="#0F6C74" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="700">5</text>
+    <text x="292" y="764" fill="#103A4E" font-family="Georgia, serif" font-size="34" font-weight="700">Post to ERP</text>
+    <text x="292" y="800" fill="#60707B" font-family="Trebuchet MS, sans-serif" font-size="22">Send accounting entry into SAP or Oracle</text>
+  </g>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="980" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F7FCFD"/>
+      <stop offset="1" stop-color="#EEF5F6"/>
+    </linearGradient>
+    <filter id="shadow" x="50" y="82" width="668" height="784" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="18"/>
+      <feGaussianBlur stdDeviation="20"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.0431373 0 0 0 0 0.164706 0 0 0 0 0.227451 0 0 0 0.12 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_1" result="shape"/>
+    </filter>
+  </defs>
+</svg>
